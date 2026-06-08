@@ -1,0 +1,100 @@
+<div class="row g-0" style="height: calc(100vh - 60px);">
+
+  <!-- Panel lateral de capas -->
+  <div class="col-md-3 bg-light border-end p-3 overflow-auto">
+
+    <h6 class="fw-bold text-uppercase text-muted mb-3">
+      <i class="bi bi-geo-alt-fill me-1 text-danger"></i> SIG — Cordillera de Sama
+    </h6>
+
+    <hr class="mt-1">
+
+    <!-- Capas -->
+    <h6 class="fw-bold text-uppercase text-muted mb-2">
+      <i class="bi bi-layers me-1"></i> Capas
+    </h6>
+
+    <div class="form-check form-switch mb-2">
+      <input class="form-check-input" type="checkbox" id="capaRutas" checked>
+      <label class="form-check-label" for="capaRutas">
+        <span class="badge bg-danger me-1">—</span> Rutas de acceso
+      </label>
+    </div>
+
+    <div class="form-check form-switch mb-2">
+      <input class="form-check-input" type="checkbox" id="capaComunidades" checked>
+      <label class="form-check-label" for="capaComunidades">
+        <span class="badge bg-success me-1">●</span> Comunidades
+      </label>
+    </div>
+
+    <div class="form-check form-switch mb-2">
+      <input class="form-check-input" type="checkbox" id="capaRiesgo">
+      <label class="form-check-label" for="capaRiesgo">
+        <span class="badge bg-warning me-1">■</span> Zonas de riesgo
+      </label>
+    </div>
+
+    <div class="form-check form-switch mb-2">
+      <input class="form-check-input" type="checkbox" id="capaHidro">
+      <label class="form-check-label" for="capaHidro">
+        <span class="badge bg-primary me-1">—</span> Hidrografía
+      </label>
+    </div>
+
+    <hr>
+
+    <!-- Mapa base -->
+    <h6 class="fw-bold text-uppercase text-muted mb-2">
+      <i class="bi bi-map me-1"></i> Mapa base
+    </h6>
+    <select id="selectBase" class="form-select form-select-sm mb-3">
+      <option value="osm">OpenStreetMap</option>
+      <option value="satelite">Satélite (Esri)</option>
+      <option value="topo">Topográfico</option>
+    </select>
+
+    <hr>
+
+    <!-- Acciones -->
+    <h6 class="fw-bold text-uppercase text-muted mb-2">
+      <i class="bi bi-tools me-1"></i> Acciones
+    </h6>
+    <div class="d-grid gap-2">
+      <button id="btnRuta" class="btn btn-sm btn-danger">
+        <i class="bi bi-signpost-2 me-1"></i> Cargar Ruta
+      </button>
+      <button id="btnLimpiar" class="btn btn-sm btn-outline-secondary">
+        <i class="bi bi-trash me-1"></i> Limpiar capas
+      </button>
+      <button id="btnExportarPDF" class="btn btn-sm btn-outline-dark">
+        <i class="bi bi-download me-1"></i> Exportar mapa
+      </button>
+    </div>
+
+    <hr>
+
+    <!-- Info foco seleccionado -->
+    <div id="infoPanel" style="display:none;">
+      <h6 class="fw-bold text-uppercase text-muted mb-2">
+        <i class="bi bi-info-circle me-1"></i> Información
+      </h6>
+      <div id="infoPanelContenido" class="small text-muted"></div>
+    </div>
+
+  </div>
+
+  <!-- Mapa -->
+  <div class="col-md-9" style="position: relative;">
+    <div id="mapSama" style="height: 100%; width: 100%;"></div>
+
+    <!-- Badge de estado flotante -->
+    <div id="badgeEstado" style="
+      position: absolute; top: 12px; right: 12px; z-index: 1000;
+      background: white; border-radius: 8px; padding: 6px 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2); font-size: 0.78rem;">
+      <span id="badgeTexto"><i class="bi bi-circle-fill text-success me-1"></i> Mapa listo</span>
+    </div>
+  </div>
+
+</div>

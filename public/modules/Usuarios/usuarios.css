@@ -1,0 +1,96 @@
+
+.container-fluid {
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+.card {
+    border-radius: 12px !important;
+    overflow: hidden;
+}
+
+.input-group-text {
+    border-color: #dee2e6;
+    transition: border-color 0.15s ease-in-out;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: #dc3545; 
+    box-shadow: 0 0 0 0.25rem rgba(220, 53, 69, 0.25);
+}
+
+
+.table thead {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+}
+
+.table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(220, 53, 69, 0.04) !important; 
+}
+
+.table td, .table th {
+    padding: 0.9rem 1rem;
+    vertical-align: middle;
+}
+
+.badge {
+    font-weight: 600;
+    padding: 0.45em 0.8em;
+    border-radius: 6px;
+}
+
+.bg-success-subtle {
+    background-color: rgba(25, 135, 84, 0.12) !important;
+}
+
+.bg-danger-subtle {
+    background-color: rgba(220, 53, 69, 0.12) !important;
+}
+
+
+.modal-content {
+    border-radius: 14px !important;
+}
+
+.modal-header {
+    border-bottom: none;
+    padding: 1.25rem 1.5rem;
+}
+
+.modal-footer {
+    border-top: none;
+    padding: 1rem 1.5rem;
+}
+
+.form-label {
+    font-size: 0.9rem;
+    color: #495057;
+}
+
+
+.btn-group .btn {
+    font-size: 0.85rem;
+    font-weight: 500;
+    padding: 0.35rem 0.75rem;
+    transition: all 0.2s;
+}
+
+.btn-group .btn:hover {
+    background-color: #f8f9fa;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

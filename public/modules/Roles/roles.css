@@ -1,0 +1,52 @@
+/* ==========================================================================
+   SIG-SAMA: Estilos del Módulo de Gestión de Roles
+   ========================================================================== */
+
+.container-fluid {
+    animation: fadeInRoles 0.25s ease-in-out;
+}
+
+/* Tablas y Hover Institucional */
+.table th {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    font-weight: 600;
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(220, 53, 69, 0.04) !important; 
+}
+
+.table td {
+    padding: 1rem;
+    vertical-align: middle;
+}
+
+/* Ajustes de foco consistentes con SIG-SAMA */
+.form-control:focus {
+    border-color: #dc3545;
+    box-shadow: 0 0 0 0.25rem rgba(220, 53, 69, 0.25);
+}
+
+/* Modales e Interfaz Limpia */
+.modal-content {
+    border-radius: 12px !important;
+}
+
+.btn-group .btn {
+    font-size: 0.85rem;
+    font-weight: 500;
+    padding: 0.4rem 0.8rem;
+}
+
+@keyframes fadeInRoles {
+    from {
+        opacity: 0;
+        transform: translateY(5px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

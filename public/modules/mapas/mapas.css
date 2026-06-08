@@ -1,0 +1,16 @@
+.capas-container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.toolbar {
+    padding: 10px;
+    background: #1e293b;
+    color: white;
+}
+
+#map {
+    height: 500px;
+    width: 100%;
+}

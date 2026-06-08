@@ -1,0 +1,58 @@
+<head>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+
+<div class="container mt-5">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2>🔥 Monitoreo de Focos de Calor - Sama</h2>
+        <button id="btnActualizar" class="btn btn-danger">
+            <i class="fas fa-sync-alt"></i> Actualizar Datos
+        </button>
+    </div>
+
+    <div class="row mb-4">
+        <div class="col-md-3 mb-3">
+            <div class="card text-white bg-dark shadow">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Focos Detectados</h5>
+                    <h2 id="totalFocos" class="display-4 fw-bold">0</h2>
+                </div>
+            </div>
+            <div class="alert alert-info mt-3" style="font-size: 0.85rem;">
+                <p class="mb-0"><strong>Nota:</strong> Datos actualizados cada 24h desde NASA FIRMS.</p>
+            </div>
+           <div class="info-satelital">
+    <p>Lectura de satélite más reciente: <span id="horaLecturaNasa">Cargando...</span></p>
+    <p>Siguiente sincronización en: <span id="cuentaRegresiva">15:00</span></p>
+</div>
+        </div>
+
+        <div class="col-md-9">
+            <div class="card shadow-sm">
+                <div id="mapaSama" style="height: 450px; width: 100%; border-radius: 8px;"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="card shadow-sm">
+        <div class="card-header bg-dark text-white">
+            <h5 class="mb-0">Listado de Coordenadas Detectadas</h5>
+        </div>
+        <div class="table-responsive">
+            <table class="table table-hover table-striped mb-0">
+                <thead class="table-secondary">
+                    <tr>
+                        <th>Latitud</th>
+                        <th>Longitud</th>
+                        <th>Satélite</th>
+                        <th>Confianza</th>
+                        <th>Hora (UTC)</th>
+                    </tr>
+                </thead>
+                <tbody id="tablaIncendios">
+                    </tbody>
+            </table>
+        </div>
+    </div>
+</div>
